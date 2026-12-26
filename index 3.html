@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#173c32">
+<title>REAL QUEST</title>
+<style>
+:root{--forest:#173c32;--deep:#102b25;--cream:#fff6df;--gold:#e9b84d;--blue:#6d9fca;--ink:#263b34;--muted:#718078;--paper:#fffdf5}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(160deg,#e8f1d8,#f8edcf 55%,#d9e8d2);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN",Meiryo,sans-serif;color:var(--ink);padding-bottom:88px}
+header{background:linear-gradient(135deg,#1b493b,#102b25);color:#fff4d5;padding:18px 18px 24px;border-bottom:4px solid var(--gold);border-radius:0 0 26px 26px;box-shadow:0 6px 0 #c99b42}
+.brand{font-weight:900;letter-spacing:2px;font-size:13px;color:#f3ce78}.hero{display:flex;align-items:center;gap:14px;margin-top:12px}.avatar{width:94px;height:104px;border-radius:25px;background:radial-gradient(circle at 50% 35%,#fff4c5 0 18%,transparent 19%),linear-gradient(145deg,#80b6a1,#386c59);border:3px solid #f0cc76;display:grid;place-items:center;font-size:56px;box-shadow:inset 0 -8px 0 #285242,0 5px 0 #0b251e}.hero h1{font-size:22px;margin:0 0 5px}.hero p{margin:3px 0;color:#e9e0c5;font-size:13px}.level{color:#ffdc83;font-weight:800}.xpbar{height:9px;background:#48685b;border-radius:9px;overflow:hidden;margin-top:8px}.xpbar span{display:block;height:100%;background:linear-gradient(90deg,#f5d77c,#e7a936);width:0%}
+main{max-width:720px;margin:auto;padding:16px}.panel{background:rgba(255,253,245,.94);border:1px solid #e6d6a9;border-radius:20px;padding:16px;margin:0 0 14px;box-shadow:0 4px 0 rgba(106,91,53,.13)}h2{font-size:17px;margin:0 0 12px;color:#294b3e}.muted{color:var(--muted);font-size:13px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.statbox{background:#f3eedb;border-radius:14px;padding:11px;text-align:center}.statbox b{display:block;font-size:20px;color:#315d4b}.statbox small{font-size:11px;color:#6c796f}.quest{display:flex;align-items:center;gap:10px;padding:12px 0;border-top:1px solid #eee4c9}.quest:first-of-type{border-top:0}.qmain{flex:1;min-width:0}.qmain b{display:block}.qmain small{color:#7a887e}.btn{border:0;border-radius:13px;padding:11px 14px;background:linear-gradient(#eac768,#d7a33e);color:#3e3219;font-weight:800;box-shadow:0 3px 0 #aa792b;font-size:14px}.btn:active{transform:translateY(2px);box-shadow:0 1px 0 #aa792b}.btn.green{background:linear-gradient(#477e66,#285640);color:#fff4d9;box-shadow:0 3px 0 #173b2c}.btn.ghost{background:#edf1e7;box-shadow:0 2px 0 #cbd5c6;color:#345346}.btn:disabled{opacity:.45}.full{width:100%}input,select{width:100%;padding:12px;border:1px solid #d9d1b9;border-radius:12px;background:#fffef9;font-size:16px;color:#263b34;margin:5px 0 10px}label{font-size:13px;font-weight:700;color:#52675a}.formrow{display:grid;grid-template-columns:1fr 100px;gap:8px}.chips{display:flex;flex-wrap:wrap;gap:7px;margin:5px 0 12px}.chip{border:1px solid #c9d8c7;background:#f0f5eb;border-radius:20px;padding:7px 10px;font-size:12px}.chip input{width:auto;margin:0 4px 0 0}.bottom{position:fixed;bottom:0;left:0;right:0;background:#173c32;padding:9px 8px calc(9px + env(safe-area-inset-bottom));display:flex;justify-content:space-around;z-index:5;border-top:3px solid var(--gold)}.tab{border:0;background:none;color:#d9e4d9;font-size:11px;padding:5px 8px}.tab span{display:block;font-size:21px;margin-bottom:2px}.tab.active{color:#ffda82;font-weight:900}.hidden{display:none!important}.toast{position:fixed;z-index:10;left:50%;top:40%;transform:translate(-50%,-50%) scale(.8);background:linear-gradient(135deg,#fff0b9,#e6b64f);color:#493411;border:3px solid #fff1b9;border-radius:22px;padding:20px 24px;text-align:center;font-weight:900;box-shadow:0 8px 30px #1a2e2580;opacity:0;pointer-events:none}.toast.show{animation:pop 1.5s ease forwards}@keyframes pop{0%{opacity:0;transform:translate(-50%,-50%) scale(.5)}15%,75%{opacity:1;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(-50%,-65%) scale(1.08)}}.slash{position:fixed;inset:0;z-index:9;pointer-events:none;overflow:hidden}.slash:after{content:"";position:absolute;left:15%;top:45%;width:75%;height:8px;background:linear-gradient(90deg,transparent,#fff,#ffe17a,transparent);box-shadow:0 0 18px #fff2a0;transform:rotate(-25deg) scaleX(0);border-radius:100%;animation:slash .55s ease-out}@keyframes slash{20%{transform:rotate(-25deg) scaleX(1)}100%{transform:rotate(-25deg) scaleX(0);opacity:0}}.done{opacity:.55;text-decoration:line-through}.historyitem{padding:10px 0;border-top:1px solid #eee4c9;font-size:13px}.footer{text-align:center;color:#7b897c;font-size:11px;padding:8px}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand">✦ REAL QUEST ✦</div>
+ <div class="hero">
+  <div class="avatar" aria-label="冒険者">🧝</div>
+  <div style="flex:1">
+   <h1 id="heroName">冒険者</h1>
+   <p><span class="level" id="heroLevel">Lv.1</span>　はじまりの冒険者</p>
+   <p id="heroXp">0 EXP</p>
+   <div class="xpbar"><span id="heroBar"></span></div>
+  </div>
+ </div>
+</header>
+<main>
+<section id="home">
+ <div class="panel">
+  <h2>🌿 冒険者ギルドへようこそ！</h2>
+  <p class="muted">小さな一歩が、未来の自分を強くする。</p>
+  <div class="stats">
+   <div class="statbox"><b id="todayCount">0</b><small>今日の達成</small></div>
+   <div class="statbox"><b id="totalXp">0</b><small>総EXP</small></div>
+   <div class="statbox"><b id="statusCount">4</b><small>能力</small></div>
+  </div>
+ </div>
+ <div class="panel"><h2>📜 今日のクエスト</h2><div id="homeQuests"></div><button class="btn green full" onclick="showTab('quests')">クエストを確認する</button></div>
+</section>
+<section id="quests" class="hidden">
+ <div class="panel">
+  <h2>📜 クエストボード</h2>
+  <label>クエスト名</label><input id="qName" placeholder="例：読書を20分する">
+  <div class="formrow"><div><label>獲得EXP</label><input id="qXp" type="number" min="1" value="30"></div><div style="display:flex;align-items:end"><button class="btn green full" onclick="addQuest()">＋ 追加</button></div></div>
+  <label>経験値を受け取る能力（複数選択可）</label><div class="chips" id="qSkills"></div>
+ </div>
+ <div class="panel"><h2>⚔️ 挑戦中のクエスト</h2><div id="questList"></div></div>
+</section>
+<section id="status" class="hidden">
+ <div class="panel"><h2>🛡️ ステータス</h2><div id="skillList"></div></div>
+ <div class="panel"><h2>✨ 能力を追加</h2><label>能力名</label><input id="skillName" placeholder="例：英語力"><button class="btn green full" onclick="addSkill()">能力を追加する</button></div>
+</section>
+<section id="history" class="hidden">
+ <div class="panel"><h2>📖 冒険の記録</h2><div id="historyList"></div><button class="btn ghost full" onclick="clearHistory()">履歴を消去</button></div>
+</section>
+<div class="footer">REAL QUEST · あなた自身が主人公の冒険</div>
+</main>
+<nav class="bottom">
+ <button class="tab active" data-tab="home" onclick="showTab('home')"><span>🏰</span>ホーム</button>
+ <button class="tab" data-tab="quests" onclick="showTab('quests')"><span>📜</span>クエスト</button>
+ <button class="tab" data-tab="status" onclick="showTab('status')"><span>🛡️</span>ステータス</button>
+ <button class="tab" data-tab="history" onclick="showTab('history')"><span>📖</span>履歴</button>
+</nav>
+<div id="toast" class="toast"></div><div id="slash" class="slash hidden"></div>
+<script>
+const KEY='realquest_v1';
+const today=()=>new Date().toLocaleDateString('sv-SE');
+let data;
+function fresh(){return {name:'冒険者',totalXp:0,skills:[{id:1,name:'筋力',xp:0},{id:2,name:'知力',xp:0},{id:3,name:'精神力',xp:0},{id:4,name:'継続力',xp:0}],quests:[],history:[],sound:true,nextId:5}}
+try{data=JSON.parse(localStorage.getItem(KEY))||fresh()}catch(e){data=fresh()}
+function save(){localStorage.setItem(KEY,JSON.stringify(data))}
+function level(x){return Math.floor(x/100)+1}
+function render(){
+ document.getElementById('heroName').textContent=data.name;
+ document.getElementById('heroLevel').textContent='Lv.'+level(data.totalXp);
+ document.getElementById('heroXp').textContent=data.totalXp+' EXP · 次のレベルまで '+(100-data.totalXp%100)+' EXP';
+ document.getElementById('heroBar').style.width=(data.totalXp%100)+'%';
+ document.getElementById('totalXp').textContent=data.totalXp;
+ document.getElementById('todayCount').textContent=data.history.filter(h=>h.date===today()).length;
+ document.getElementById('statusCount').textContent=data.skills.length;
+ document.getElementById('qSkills').innerHTML=data.skills.map(s=>`<label class="chip"><input type="checkbox" value="${s.id}" checked> ${esc(s.name)}</label>`).join('');
+ const active=data.quests.filter(q=>!q.done);
+ document.getElementById('questList').innerHTML=active.length?active.map(q=>`<div class="quest"><div class="qmain"><b>${esc(q.name)}</b><small>+${q.xp} EXP · ${q.skills.map(id=>esc(data.skills.find(s=>s.id===id)?.name||'')).filter(Boolean).join('・')}</small></div><button class="btn" onclick="completeQuest(${q.id})">達成！</button></div>`).join(''):'<p class="muted">クエストはまだありません。新しい冒険を登録しよう！</p>';
+ document.getElementById('homeQuests').innerHTML=active.slice(0,3).map(q=>`<div class="quest"><div class="qmain"><b>${esc(q.name)}</b><small>+${q.xp} EXP</small></div><button class="btn" onclick="completeQuest(${q.id})">達成</button></div>`).join('')||'<p class="muted">今日のクエストはこれから！</p>';
+ document.getElementById('skillList').innerHTML=data.skills.map(s=>`<div class="quest"><div class="qmain"><b>${esc(s.name)}　Lv.${level(s.xp)}</b><small>${s.xp} EXP · 次まで ${100-s.xp%100} EXP</small><div class="xpbar" style="background:#e6e8dc"><span style="width:${s.xp%100}%;background:linear-gradient(90deg,#72a889,#d5aa4c)"></span></div></div><button class="btn ghost" onclick="adjustSkill(${s.id})">±</button></div>`).join('');
+ document.getElementById('historyList').innerHTML=data.history.length?[...data.history].reverse().map(h=>`<div class="historyitem"><b>${esc(h.name)}</b>　<span style="color:#9a742e">+${h.xp} EXP</span><br><span class="muted">${h.date} · ${h.skills.map(esc).join('・')}</span></div>`).join(''):'<p class="muted">まだ冒険の記録はありません。</p>';
+ save();
+}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function addQuest(){let name=document.getElementById('qName').value.trim(),xp=Math.max(1,Math.min(9999,Number(document.getElementById('qXp').value)||0)),skills=[...document.querySelectorAll('#qSkills input:checked')].map(x=>Number(x.value));if(!name){alert('クエスト名を入力してね！');return}data.quests.push({id:data.nextId++,name,xp,skills,done:false});document.getElementById('qName').value='';render();showTab('quests');toast('新しいクエストを登録！','📜')}
+function addSkill(){let name=document.getElementById('skillName').value.trim();if(!name)return alert('能力名を入力してね');data.skills.push({id:data.nextId++,name,xp:0});document.getElementById('skillName').value='';render();toast('能力が増えたよ！','✨')}
+function adjustSkill(id){let s=data.skills.find(x=>x.id===id),v=prompt(s.name+' のEXPをいくつ増減する？（例：20 または -10）','10');if(v===null)return;let n=Number(v);if(!Number.isFinite(n))return alert('数字を入力してね');s.xp=Math.max(0,s.xp+n);render();toast('ステータスを更新！','🛡️')}
+function completeQuest(id){let q=data.quests.find(x=>x.id===id);if(!q||q.done)return;q.done=true;data.totalXp+=q.xp;let names=[];q.skills.forEach(id=>{let s=data.skills.find(x=>x.id===id);if(s){s.xp+=q.xp;names.push(s.name)}});data.history.push({name:q.name,xp:q.xp,skills:names,date:today()});render();effect();toast('クエスト達成！ +'+q.xp+' EXP','⚔️')}
+function effect(){let el=document.getElementById('slash');el.classList.remove('hidden');el.style.animation='none';void el.offsetWidth;el.style.animation='';setTimeout(()=>el.classList.add('hidden'),650);if(data.sound){try{let ctx=new(window.AudioContext||window.webkitAudioContext)(),o=ctx.createOscillator(),g=ctx.createGain();o.type='triangle';o.frequency.setValueAtTime(520,ctx.currentTime);o.frequency.exponentialRampToValueAtTime(980,ctx.currentTime+.12);g.gain.setValueAtTime(.12,ctx.currentTime);g.gain.exponentialRampToValueAtTime(.001,ctx.currentTime+.35);o.connect(g);g.connect(ctx.destination);o.start();o.stop(ctx.currentTime+.36)}catch(e){}}}
+function toast(msg,emoji){let t=document.getElementById('toast');t.innerHTML=emoji+'<br>'+esc(msg);t.classList.remove('show');void t.offsetWidth;t.classList.add('show')}
+function showTab(tab){['home','quests','status','history'].forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==tab));document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));render()}
+function clearHistory(){if(confirm('履歴だけを消去しますか？EXPは残ります')){data.history=[];render()}}
+render();
+</script>
+</body></html>
